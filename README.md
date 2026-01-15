@@ -50,4 +50,5 @@ No claims of clinical utility are made.
 - No proprietary data
 
 ## Purpose
-This project was developed as a methodological prototype suitable for a PhD interview presentation.
+This project was developed as a methodological prototype suitable for a PhD preparation.
+
